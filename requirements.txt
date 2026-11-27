@@ -1,0 +1,22 @@
+# Core Framework and Web Dashboard
+streamlit>=1.35.0
+
+# Computer Vision & Video Processing
+opencv-python>=4.8.0
+
+# Deep Learning & Pose Estimation
+torch>=2.0.0
+ultralytics>=8.0.0
+
+# Scientific & Data Processing
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Visualization & Plotting
+plotly>=5.18.0
+
+# Tracking & Linear Assignment
+lap>=0.5.13
+
+# Testing & Quality Assurance
+pytest>=8.0.0
